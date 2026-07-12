@@ -1,3 +1,5 @@
+# Collecting the input and predicting the price.
+
 import pickle
 import streamlit as st
 import pandas as pd
